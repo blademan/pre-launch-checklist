@@ -2,7 +2,7 @@
 
 One page to run before any client site goes live. Written for design studios and the people who build their sites. Stack-agnostic.
 
-Copy it, adapt it, pass it on to your team. A printable A4 version is at [unbrandedcode.com/pre-launch-checklist.pdf](https://unbrandedcode.com/pre-launch-checklist.pdf).
+Copy it, adapt it, pass it on to your team. If you want a second pair of eyes on a site before it goes live, see the [pre-launch review](https://unbrandedcode.com/pre-launch-review/) at unbrandedcode.com.
 
 ## Backups and rollback
 
